@@ -2,16 +2,20 @@
 
 A phase-parametric resonance transducer: a desktop verification device for testing whether a driven non-equilibrium phase free energy can be amplified, read out, and rectified through a high-Q resonator at the parametric threshold.
 
-> **Scope and honesty**: This repository contains **designs, 3D models, routing data, and rendering scripts**. It is a *principle-verification* artifact, not a validated energy machine. All electrical values (Q, ω₀, h, γ, μ coupling, gains, thresholds) are **uncalibrated**. Equilibrium vacuum zero-point energy cannot be continuously extracted; only externally pumped / non-equilibrium phase free energy is metered here.
+> **Scope and honesty**: This repository contains **designs, 3D models, routing data, rendering scripts, physical principles, assembly process, and formal proofs**. It is a *principle-verification* artifact, not a validated energy machine. All electrical values (Q, ω₀, h, γ, μ coupling, gains, thresholds) are **uncalibrated**. Equilibrium vacuum zero-point energy cannot be continuously extracted; only externally pumped / non-equilibrium phase free energy is metered here.
 
 ## Repository layout
 
 ```
-assets/    high-quality renders and 3D models of the full device
-pcb/       controller board layout, 3D model, and autorouting result
-scripts/   generators: device/PCB geometry, A* router, layout renderer, PBR renderer
-FAB_NOTES.md  assembly notes and honesty boundary
+PRINCIPLE.md  full physical principle, equations, thresholds, and formal results
+ASSEMBLY.md   manufacturing and assembly process, test decisions, tooling
+assets/       high-quality renders and 3D models of the full device
+pcb/          controller board layout, 3D model, and autorouting result
+proofs/       Lean 4 formalization (PhaseParametricTransducer.lean)
+scripts/      generators: device/PCB geometry, A* router, layout renderer, PBR renderer
+assembly/     cleaned bill of materials (TR-01…TR-22)
 dimensions.csv part dimensions (source of truth for the drawings)
+LICENSE       MIT
 ```
 
 ## Physics in one line
@@ -42,6 +46,10 @@ The readout is a cyclotron-frequency shift \(R_{ci}=\omega_{ci}^{\rm on}/\omega_
 | `pcb/layout.png` | Controller layout with **real A\* routing**: 204 pads, 12 nets (all routed), 24 vias |
 | `pcb/board_iso.png` | Controller board PBR render |
 | `pcb/route.json` | Routed segments, vias, and statistics |
+| `PRINCIPLE.md` | Physical chain, RWA eigenvalue derivation, threshold, R_ci criterion, energy ledger, honesty boundary |
+| `ASSEMBLY.md` | Datum, assembly order, critical processes, test decisions, tooling |
+| `proofs/PhaseParametricTransducer.lean` | Lean 4 formalization: 33 theorem groups, server-built (6624 jobs), zero `sorry`/`admit` |
+| `assembly/bom.csv` | Cleaned mechanical BOM (TR-01…TR-22) |
 | `scripts/` | Reproducible generators (sculta geometry, A\* router, PIL layout, Three.js PBR renderer) |
 
 ## Reproducing
