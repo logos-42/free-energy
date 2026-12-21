@@ -1,0 +1,62 @@
+﻿图号,名称,材质,数量,尺寸项,数值(mm),说明
+PhaseTransducer-01,底座圆盘,Al 6061-T6,1,外径,240,承载全部组件；上表面为装配基准 A
+PhaseTransducer-01,底座圆盘,Al 6061-T6,1,厚,8,承载全部组件；上表面为装配基准 A
+PhaseTransducer-01,底座圆盘,Al 6061-T6,1,安装孔 PCD,192,承载全部组件；上表面为装配基准 A
+PhaseTransducer-01,底座圆盘,Al 6061-T6,1,孔数,4,承载全部组件；上表面为装配基准 A
+PhaseTransducer-01,底座圆盘,Al 6061-T6,1,孔径,6.6,承载全部组件；上表面为装配基准 A
+PhaseTransducer-02,底座装饰环,Al 6061-T6,1,外径,244,压入底座外缘，标识外径包络
+PhaseTransducer-02,底座装饰环,Al 6061-T6,1,内径,232,压入底座外缘，标识外径包络
+PhaseTransducer-02,底座装饰环,Al 6061-T6,1,厚,4,压入底座外缘，标识外径包络
+PhaseTransducer-03,支脚,Al 6061-T6,4,边长,18,四点支撑，底面为基准 B
+PhaseTransducer-03,支脚,Al 6061-T6,4,高,12,四点支撑，底面为基准 B
+PhaseTransducer-03,支脚,Al 6061-T6,4,中心距,192,四点支撑，底面为基准 B
+PhaseTransducer-04,防护罩筒,PC 透明（或亚克力）,1,外径,224,半透明观察窗；与底座止口配合
+PhaseTransducer-04,防护罩筒,PC 透明（或亚克力）,1,内径,216,半透明观察窗；与底座止口配合
+PhaseTransducer-04,防护罩筒,PC 透明（或亚克力）,1,高,150,半透明观察窗；与底座止口配合
+PhaseTransducer-04,防护罩筒,PC 透明（或亚克力）,1,壁厚,4,半透明观察窗；与底座止口配合
+PhaseTransducer-05,顶盖,PC 透明（或亚克力）,1,外径,224,相位源穿出孔 Ø16
+PhaseTransducer-05,顶盖,PC 透明（或亚克力）,1,厚,6,相位源穿出孔 Ø16
+PhaseTransducer-05,顶盖,PC 透明（或亚克力）,1,中心孔,16,相位源穿出孔 Ø16
+PhaseTransducer-06,顶盖压边环,Al 6061-T6,1,外径,228,压紧顶盖与罩筒
+PhaseTransducer-06,顶盖压边环,Al 6061-T6,1,内径,216,压紧顶盖与罩筒
+PhaseTransducer-06,顶盖压边环,Al 6061-T6,1,厚,5,压紧顶盖与罩筒
+PhaseTransducer-07,相位源天线杆,Cu 镀金,1,直径,6,注入 θ 相位，端点球 Ø10
+PhaseTransducer-07,相位源天线杆,Cu 镀金,1,长,42,注入 θ 相位，端点球 Ø10
+PhaseTransducer-08,相位源注入环,Cu 镀金,1,外径,66,环心与 Z 轴同轴度 ≤0.3
+PhaseTransducer-08,相位源注入环,Cu 镀金,1,线径,6,环心与 Z 轴同轴度 ≤0.3
+PhaseTransducer-09,相位源端点球,Cu 镀金,1,直径,10,
+PhaseTransducer-10,谐振器支柱,不锈钢 304,1,直径,12,连接底座与振子轮毂
+PhaseTransducer-10,谐振器支柱,不锈钢 304,1,长,80,连接底座与振子轮毂
+PhaseTransducer-11,谐振器轮毂,黄铜 H62,1,直径,28,
+PhaseTransducer-11,谐振器轮毂,黄铜 H62,1,厚,10,
+PhaseTransducer-12,谐振器辐条,黄铜 H62,4,长,46,四点均布
+PhaseTransducer-12,谐振器辐条,黄铜 H62,4,宽,5,四点均布
+PhaseTransducer-12,谐振器辐条,黄铜 H62,4,厚,5,四点均布
+PhaseTransducer-13,高 Q 谐振环,黄铜 H62（表面抛光）,1,外径,134,核心振子；Q 值待测
+PhaseTransducer-13,高 Q 谐振环,黄铜 H62（表面抛光）,1,内径,98,核心振子；Q 值待测
+PhaseTransducer-13,高 Q 谐振环,黄铜 H62（表面抛光）,1,厚,18,核心振子；Q 值待测
+PhaseTransducer-14,参量调制外线圈,漆包铜线 + 骨架,1,外径,176,2ω₀ 调制；匝数/线径待标定
+PhaseTransducer-14,参量调制外线圈,漆包铜线 + 骨架,1,内径,160,2ω₀ 调制；匝数/线径待标定
+PhaseTransducer-14,参量调制外线圈,漆包铜线 + 骨架,1,高,24,2ω₀ 调制；匝数/线径待标定
+PhaseTransducer-15,参量调制内线圈,漆包铜线 + 骨架,1,外径,84,
+PhaseTransducer-15,参量调制内线圈,漆包铜线 + 骨架,1,内径,72,
+PhaseTransducer-15,参量调制内线圈,漆包铜线 + 骨架,1,高,24,
+PhaseTransducer-16,调制绕组块,漆包铜线 + 骨架,6,长,9,六点均布
+PhaseTransducer-16,调制绕组块,漆包铜线 + 骨架,6,宽,7,六点均布
+PhaseTransducer-16,调制绕组块,漆包铜线 + 骨架,6,高,24,六点均布
+PhaseTransducer-17,μ/R_ci 读出环,PCB 环形天线,1,外径,148,读出质量响应差 μ；R_ci 判据 >3σ
+PhaseTransducer-17,μ/R_ci 读出环,PCB 环形天线,1,内径,142,读出质量响应差 μ；R_ci 判据 >3σ
+PhaseTransducer-17,μ/R_ci 读出环,PCB 环形天线,1,厚,6,读出质量响应差 μ；R_ci 判据 >3σ
+PhaseTransducer-18,读出探针,PCB 环形天线,4,直径,7,四点均布
+PhaseTransducer-19,锁相反馈板,FR4 PCB 1.6 mm,1,长,62,相位锁定 φ
+PhaseTransducer-19,锁相反馈板,FR4 PCB 1.6 mm,1,宽,38,相位锁定 φ
+PhaseTransducer-19,锁相反馈板,FR4 PCB 1.6 mm,1,厚,3,相位锁定 φ
+PhaseTransducer-20,整流负载板,FR4 PCB 1.6 mm,1,长,62,能量账本输出
+PhaseTransducer-20,整流负载板,FR4 PCB 1.6 mm,1,宽,38,能量账本输出
+PhaseTransducer-20,整流负载板,FR4 PCB 1.6 mm,1,厚,3,能量账本输出
+PhaseTransducer-21,输出端子,Cu 镀镍,2,外径,14,
+PhaseTransducer-21,输出端子,Cu 镀镍,2,内径,6,
+PhaseTransducer-21,输出端子,Cu 镀镍,2,长,14,
+PhaseTransducer-22,铭牌,Al 阳极氧化,1,长,64,标识 Phase Transducer
+PhaseTransducer-22,铭牌,Al 阳极氧化,1,高,14,标识 Phase Transducer
+PhaseTransducer-22,铭牌,Al 阳极氧化,1,厚,2,标识 Phase Transducer

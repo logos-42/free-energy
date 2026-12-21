@@ -1,0 +1,59 @@
+# Phase Parametric Resonance Transducer
+
+A phase-parametric resonance transducer: a desktop verification device for testing whether a driven non-equilibrium phase free energy can be amplified, read out, and rectified through a high-Q resonator at the parametric threshold.
+
+> **Scope and honesty**: This repository contains **designs, 3D models, routing data, and rendering scripts**. It is a *principle-verification* artifact, not a validated energy machine. All electrical values (Q, ω₀, h, γ, μ coupling, gains, thresholds) are **uncalibrated**. Equilibrium vacuum zero-point energy cannot be continuously extracted; only externally pumped / non-equilibrium phase free energy is metered here.
+
+## Repository layout
+
+```
+assets/    high-quality renders and 3D models of the full device
+pcb/       controller board layout, 3D model, and autorouting result
+scripts/   generators: device/PCB geometry, A* router, layout renderer, PBR renderer
+FAB_NOTES.md  assembly notes and honesty boundary
+dimensions.csv part dimensions (source of truth for the drawings)
+```
+
+## Physics in one line
+
+The rotating-wave envelope of
+
+\[
+\ddot x + 2\gamma\dot x + \omega_0^2[1+h\cos(2\omega_0 t+\phi)]x = F_\theta/m_{\rm eff}
+\]
+
+has an eigenvalue \(\lambda_+ = h\omega_0/4 - \gamma\). The parametric threshold is
+
+\[
+h > \frac{4\gamma}{\omega_0} = \frac{2}{Q}.
+\]
+
+The readout is a cyclotron-frequency shift \(R_{ci}=\omega_{ci}^{\rm on}/\omega_{ci}^{\rm off}-1\), with decision line \(R_{ci}>3\sigma\). The energy ledger is \(\Sigma W_{\rm out}\le\Sigma W_{\rm pump}+\Sigma\Delta U_{\rm nonEq}\).
+
+## What is included
+
+| Path | Content |
+|---|---|
+| `assets/transducer_iso.png` | Full-device PBR render (studio lighting, soft shadows) |
+| `assets/transducer_front.png` / `transducer_top.png` | Orthographic-style PBR views |
+| `assets/transducer_exploded.png` | Exploded assembly render |
+| `assets/principle_annotated.png` | Render with six-step physical-chain annotation |
+| `assets/transducer.glb` / `.sculta` | Full device: 1559 parts, glass observation lid, wound coils, readout ring, source stack, embedded controller |
+| `pcb/layout.png` | Controller layout with **real A\* routing**: 204 pads, 12 nets (all routed), 24 vias |
+| `pcb/board_iso.png` | Controller board PBR render |
+| `pcb/route.json` | Routed segments, vias, and statistics |
+| `scripts/` | Reproducible generators (sculta geometry, A\* router, PIL layout, Three.js PBR renderer) |
+
+## Reproducing
+
+All heavy generation was done on a Linux server; the local machine only receives the outputs.
+
+- Device geometry: `python3 scripts/gen_device.py` → `transducer.sculta` / `transducer_exploded.sculta`
+- Meshing: `sculta eval --scene --out transducer.glb transducer.sculta`
+- PCB routing: `python3 scripts/route.py` → `pcb/route.json`
+- PCB layout: `python3 scripts/render_layout.py` → `pcb/layout.png`
+- PBR renders: `node scripts/server_render.mjs <glb> <out.png> <az> <el> <size>` (Three.js + Playwright, headless Chromium with SwiftShader)
+
+## License
+
+MIT — see [LICENSE](LICENSE).
