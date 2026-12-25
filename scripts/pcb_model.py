@@ -10,7 +10,7 @@ import json
 import math
 import pathlib
 
-import board_v2 as B
+import board_spec as B
 
 HERE = pathlib.Path(__file__).resolve()
 ROOT = HERE.parents[1]
